@@ -3,11 +3,11 @@
   Disabled and handicapped people face difficulties in moving from one place to another. They constantly need someone's assistance to move around. In order to make their life bit easier we want to make a hand gestured wheel chair. This would be easier for them to operate with less effort and make themselves independent.
 ## Introduction
 Today in this modern era around 
-world’s 10 percents, around 650 million people are suffering 
+world’s 10 percent, around 650 million people are suffering 
 from physical disability. In order to make their life bit easier 
 we decided to make a hand gesture controlled wheel chair 
 which will be working on the gesture of their hand.The disabled people 
-always find difficulties in moving from one room to another 
+always have difficulties in moving from one room to another 
 and even to do that the handicapped person was 
 dependent on someone else who will push the wheelchair 
 manually and take the handicapped person from one place 
