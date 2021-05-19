@@ -16,5 +16,5 @@ Wheelchair the handicapped person is independent and he
 need not to ask for help from any other person to move his 
 wheelchair. Just with the movement of his hand the 
 handicapped person is able to move from one place to 
-another without needing anyone’s assistance which also 
+another without anyone’s assistance which also 
 makes him self-dependent.
