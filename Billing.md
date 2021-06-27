@@ -14,4 +14,5 @@
 |12.|Transmitter and receiver|-|-|1|260|
 |13.|Flex sensor|-|-|2|1120|
 |14.|DC motor|
-|15.|Battery|-|12v|-|1050|
+|15.|Battery|-|12v|1|1050|
+|16.|Ultrasonic sensors|-|-|1|75|
