@@ -4,7 +4,7 @@
 |2.|Wheelchair bell| Stainless steel|70mmx68mm|1|100|
 |3.|Seat belt| Hard plastic|2 point seat belt|1|340|
 |4.|Breaks|Hard plastic|-|2|470|
-|5.|Gloves|Fur|-|1|120|
+|5.|Gloves|Woolen|-|1|120|
 |6.|Front wheel| Nylon ABS|-|2|120|
 |7.|Back wheel| Aluminum and rubber|-|2|1280|
 |8.|Buzzer|Plastic|-|1|90|
